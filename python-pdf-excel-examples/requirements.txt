@@ -1,0 +1,6 @@
+pandas
+openpyxl
+pdfplumber
+pypdf[crypto]
+reportlab
+matplotlib
